@@ -18,3 +18,5 @@ sidebar-activity-settings = Настройки
 # Название кнопки со счётчиком для скринридера: $label — раздел, $count — число элементов.
 sidebar-activity-spoken = { $label }, { $count }
 sidebar-activity-spoken-new = { $label }, { $count }, новая активность
+
+sidebar-activity-bots = Боты

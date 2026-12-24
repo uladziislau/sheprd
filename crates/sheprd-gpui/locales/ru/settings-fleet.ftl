@@ -188,3 +188,34 @@ settings-fleet-update-row-description = { $count ->
 settings-fleet-update-row-ask = Проверить и обновить { $machines }? Каждый загрузит подписанный релиз, установит его и перезапустится (этот компьютер — последним). Терминалы и агенты продолжат работать.
 settings-fleet-update-row-none = Сейчас ни один компьютер fleet нельзя обновить.
 settings-fleet-update-button = Обновить все…
+
+settings-fleet-homed-notice = Агент ретрансляции останавливается при выходе из системы
+settings-fleet-homed-notice-detail = { $count ->
+    [one] У аккаунта на { $hosts } домашний каталог systemd-homed: он остаётся зашифрованным, пока этот человек не войдёт в систему, поэтому linger не включается (systemd/systemd#34151), а агент ретрансляции работает только пока этот человек в системе.
+   *[other] У { $count } аккаунтов на { $hosts } домашние каталоги systemd-homed: они остаются зашифрованными, пока эти люди не войдут в систему, поэтому linger не включается (systemd/systemd#34151), а агенты ретрансляции работают только пока эти люди в системе.
+}
+settings-fleet-stuck-title = { $count ->
+    [one] Компьютер перестал синхронизировать парк
+   *[other] { $count } компьютеров перестали синхронизировать парк
+}
+settings-fleet-stuck-full-here = Журнал парка на этом компьютере заполнен.
+settings-fleet-stuck-full = Журнал парка на { $machine } заполнен.
+settings-fleet-stuck-behind = { $machine } не получает изменения парка уже { $duration }.
+settings-fleet-stuck-description = Пока они не догонят, они не видят новые компьютеры и отвергают их подключения. Перезапуск фонового сервиса загрузит текущую сборку и обрежет заполненный журнал; терминалы и агенты продолжат работать.
+settings-fleet-stuck-restart = { $count ->
+    [1] Перезапустить
+    [2] Перезапустить оба
+   *[other] Перезапустить все { $count }
+}
+settings-fleet-stuck-minutes = { $count ->
+    [one] минуту
+   *[other] { $count } минут
+}
+settings-fleet-stuck-hours = { $count ->
+    [one] час
+   *[other] { $count } часов
+}
+settings-fleet-stuck-days = { $count ->
+    [one] день
+   *[other] { $count } дней
+}

@@ -6,7 +6,6 @@ settings-general-section-interface = Интерфейс
 settings-general-section-features = Возможности
 settings-general-section-clipboard = Буфер обмена
 settings-general-section-worktrees = Рабочие деревья
-settings-general-section-browser-skill = Навык браузера
 settings-general-section-startup = Запуск
 settings-general-section-updates = Обновления
 

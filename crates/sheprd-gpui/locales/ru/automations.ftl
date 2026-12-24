@@ -42,7 +42,7 @@ automations-doing-install-sample = Добавление примера…
 automations-sample-pr-gate-name = Ворота PR
 automations-sample-pr-gate-category = Pull request
 automations-sample-pr-gate-schedule = каждые 30 мин или из чата
-automations-sample-pr-gate-description = Проходит по каждому открытому pull request с открытым агентом или только по чату, из которого запущено через кнопку автоматизаций в чате. Проверяет конфликты слияния, ждёт завершения CI и ревью Greptile и отправляет агенту этого PR то, что не прошло. Зелёный pull request не тратит ход агента.
+automations-sample-pr-gate-description = Проходит по каждому открытому pull request с открытым агентом или только по pull request этого чата, если запущено из «Автоматизации» под + в чате. Проверяет конфликты слияния, ждёт завершения CI и ревью Greptile и отправляет агенту этого PR то, что не прошло. Зелёный pull request не тратит ход агента.
 automations-sample-review-spaces-name = Ревью выбранных пространств
 automations-sample-review-spaces-category = Ревью
 automations-sample-review-spaces-schedule = из боковой панели
@@ -299,3 +299,8 @@ automations-droplets-files = { $count ->
 }
 automations-palette-prefix = Автоматизация: { $name }
 automations-menu-section = Автоматизации
+
+automations-sample-approve-and-merge-name = Одобрить и слить
+automations-sample-approve-and-merge-category = Pull request
+automations-sample-approve-and-merge-schedule = из чата
+automations-sample-approve-and-merge-description = Запускается из «Автоматизации» под + в чате, чтобы одобрить pull request этого чата в текущем виде. Сама следит за CI, Greptile и конфликтами слияния, перезапускает джобы, упавшие из-за сети, просит Greptile о ревью, решает закрытые обсуждения и сливает, как только всё прошло на одном коммите. Агенту PR отправляется запрос только когда есть что исправить, а логи падений и замечания уже в запросе. Останавливается и сообщает вам, если открыто ревью человека, кто-то другой пушит или агенту нужны вы.

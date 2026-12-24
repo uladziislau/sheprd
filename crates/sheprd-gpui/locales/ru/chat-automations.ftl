@@ -25,3 +25,5 @@ chat-automations-check-ci = CI
 chat-automations-check-greptile = Greptile
 chat-automations-check-approved = Одобрено
 chat-automations-not-started = Запуск не начался; смотрите раздел «Автоматизации».
+
+chat-automations-check-merged = Слито
