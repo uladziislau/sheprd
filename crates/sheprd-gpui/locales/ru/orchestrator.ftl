@@ -70,9 +70,10 @@ orchestrator-newer-schema = Общие данные имеют схему { $fou
 orchestrator-banner-of = { $project }: { $text }
 # Метка проблем в заголовке, для чтения вслух, и список, который она открывает.
 orchestrator-problems = { $count ->
-    [one] Проект требует внимания
-   [few] Проекта требуют внимания: { $count }
-   *[other] Проектов требуют внимания: { $count }
+    [1] Проект требует внимания
+    [one] { $count } проект требует внимания
+    [few] { $count } проекта требуют внимания
+   *[other] { $count } проектов требуют внимания
 }
 orchestrator-problems-title = Проблемы синхронизации
 orchestrator-problems-copy = Скопировать подробности

@@ -20,7 +20,7 @@ pr-stack-ready = { $count ->
    *[other] Готово к слиянию { $count } pull request'ов
 }
 pr-stack-ready-detail = { $count ->
-    [one] Ниже больше нет открытых.
+    [1] Ниже больше нет открытых.
    *[other] Слияние также затронет открытые pull request'ы ниже, снизу вверх.
 }
 pr-stack-merged = Слито
@@ -93,7 +93,7 @@ pr-stack-queue-add-one = Добавить в очередь слияния
 # Стек, вычисленный по базовым веткам, а не поддерживаемый GitHub.
 pr-stack-inferred = Вычислено по базовым веткам: каждый pull request сливается отдельно.
 pr-stack-inferred-ready-detail = { $count ->
-    [one] Ниже больше нет открытых.
+    [1] Ниже больше нет открытых.
    *[other] Сливайте их по одному, снизу вверх.
 }
 

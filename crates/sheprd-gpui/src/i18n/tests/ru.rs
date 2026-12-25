@@ -30,9 +30,26 @@ fn russian_plural_branches_show_counts_above_twenty() {
         );
         assert_eq!(
             fl!("usage-activity-across", sessions = count, machines = count),
-            format!("В {number} сессии · на {number} машине")
+            format!("В \u{2068}{number} сессии\u{2069} · на \u{2068}{number} машине\u{2069}")
+        );
+        assert_eq!(
+            fl!("suggestions-chip", count = count),
+            format!("{number} предложение ждёт вас")
         );
     }
+
+    assert_eq!(
+        fl!("suggestions-chip", count = 1),
+        "Одно предложение ждёт вас"
+    );
+    assert_eq!(
+        fl!("suggestions-chip", count = 22),
+        "\u{2068}22\u{2069} предложения ждут вас"
+    );
+    assert_eq!(
+        fl!("cloud-setup-summary-runs", lines = 22),
+        "Запустит \u{2068}22\u{2069} строки вашего скрипта."
+    );
 }
 
 #[test]
